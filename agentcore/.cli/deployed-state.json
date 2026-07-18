@@ -1,3 +1,23 @@
 {
-  "targets": {}
+  "targets": {
+    "default": {
+      "resources": {
+        "runtimes": {
+          "CustomerSupport": {
+            "runtimeId": "CustomerSupport_CustomerSupport-7bTTUT9HRk",
+            "runtimeArn": "arn:aws:bedrock-agentcore:us-west-2:369011955144:runtime/CustomerSupport_CustomerSupport-7bTTUT9HRk",
+            "roleArn": "arn:aws:iam::369011955144:role/AgentCore-CustomerSupport-ApplicationAgentCustomerS-fHEBjdjdvwpk"
+          }
+        },
+        "memories": {
+          "SharedMemory": {
+            "memoryId": "CustomerSupport_SharedMemory-5fRQulFvzw",
+            "memoryArn": "arn:aws:bedrock-agentcore:us-west-2:369011955144:memory/CustomerSupport_SharedMemory-5fRQulFvzw"
+          }
+        },
+        "stackName": "AgentCore-CustomerSupport-default",
+        "deployHash": "c02b4522f6fab5d0"
+      }
+    }
+  }
 }
